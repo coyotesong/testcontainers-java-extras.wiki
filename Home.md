@@ -16,7 +16,7 @@ This repo covers custom TestContainer resources.
 - EMail
 - LDAP (OpenSSL) + MIT KDC
 - FreeIPA
-- [Hadoop HDFS](https://github.com/coyotesong/testcontainers-java-extras/wiki/hadoop-hdfs)
+- [Hadoop HDFS](https://github.com/coyotesong/testcontainers-java-extras/wiki/Hadoop-HDFS)
 
 
 ## [Hamcrest Matchers](https://github.com/coyotesong/testcontainers-java-extras/wiki/Custom-TestContainer-resources#hamcrest-matchers)
