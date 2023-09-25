@@ -8,7 +8,7 @@ This repo covers custom TestContainer resources.
 ## [Aspirational](https://github.com/coyotesong/testcontainers-java-extras/wiki/Custom-TestContainer-resources#aspirational)
 
 ### [Databases](https://github.com/coyotesong/testcontainers-java-extras/wiki/Custom-TestContainer-resources#databases-1)
-- Teradata
+- [Teradata](https://github.com/coyotesong/testcontainers-java-extras/wiki/Custom-TestContainer-resources#teradata)
 - Hadoop Hive
 
 ### [Other](https://github.com/coyotesong/testcontainers-java-extras/wiki/Custom-TestContainer-resources#other)
