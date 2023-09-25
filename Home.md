@@ -20,3 +20,9 @@ This repo covers custom TestContainer resources.
 
 
 ## [Hamcrest Matchers](https://github.com/coyotesong/testcontainers-java-extras/wiki/Custom-TestContainer-resources#hamcrest-matchers)
+
+### Database Matchers
+
+- Table.exists
+- Record.exists
+- Record.matches
