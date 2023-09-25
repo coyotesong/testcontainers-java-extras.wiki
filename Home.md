@@ -8,7 +8,7 @@ This repo covers custom TestContainer resources.
 ## [Aspirational](https://github.com/coyotesong/testcontainers-java-extras/wiki/Custom-TestContainer-resources#aspirational)
 
 ### [Databases](https://github.com/coyotesong/testcontainers-java-extras/wiki/Custom-TestContainer-resources#databases-1)
-- [Teradata](https://github.com/coyotesong/testcontainers-java-extras/wiki/Custom-TestContainer-resources#teradata)
+- [Teradata](https://github.com/coyotesong/testcontainers-java-extras/wiki/teradata)
 - Hadoop Hive
 
 ### [Other](https://github.com/coyotesong/testcontainers-java-extras/wiki/Custom-TestContainer-resources#other)
@@ -16,7 +16,7 @@ This repo covers custom TestContainer resources.
 - EMail
 - LDAP (OpenSSL) + MIT KDC
 - FreeIPA
-- [Hadoop HDFS]
+- [Hadoop HDFS](https://github.com/coyotesong/testcontainers-java-extras/wiki/hadoop-hdfs)
 
 
 ## [Hamcrest Matchers](https://github.com/coyotesong/testcontainers-java-extras/wiki/Custom-TestContainer-resources#hamcrest-matchers)
